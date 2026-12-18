@@ -1,0 +1,19 @@
+# Local generation state, locks, refresh status, and legacy backups
+state/
+
+# Python / test caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Scratch / local env / editor settings
+_tmp_write_dash.py
+.env
+.vscode/
+
+# Large local data dumps and generated backups (stored in the v1.0 backup, not Git)
+embassy_data.json
+embassy_data.json.bak
+embassy_data.updated
+tools/backups/
